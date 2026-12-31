@@ -15,29 +15,32 @@ Powered by a lightweight Proxy GGPO Hook (`ggponet.dll`), asynchronous remuxing,
 
 ## 🖼️ Interface & Forensic Report Previews
 
-### 1. Live Replay, Dual-Wing HD Input HUD & Director Panel
+### 1. Live Replay & Dual-Wing HD Input HUD
 <p align="center">
   <img src="assets/v2.0_live_garou_en.png" alt="Garou MOW live replay with English UI and dual-wing HD input HUD" width="48%" />
-  <img src="assets/v2.0_ui_panel_en.png" alt="Director control panel with 60fps MP4 recording studio" width="48%" />
+  <img src="assets/v2.0_live_sf3_akuma.png" alt="SF3.3 live replay with Capcom 6-button HD input waterfall" width="48%" />
 </p>
 <p align="center">
-  <img src="assets/v2.0_live_sf3_akuma.png" alt="SF3.3 live replay with Capcom 6-button HD input waterfall" width="48%" />
-  <img src="assets/v2.0_live_sf3_combo.png" alt="SF3.3 live combo with dual-wing transparent input overlay" width="48%" />
+  <img src="assets/v2.0_live_sf3_combo.png" alt="SF3.3 live combo with dual-wing transparent input overlay" width="75%" />
 </p>
 
-### 2. Mini Floating Bar & Anti-Aliased Progress Orb (`F11`)
+### 2. Director Panel, Mini Floating Bar & Progress Orb (`F11`)
 <p align="center">
-  <img src="assets/v2.0_mini_bar.png" alt="Semi-transparent floating mini control bar" width="48%" />
-  <img src="assets/v2.0_mini_orb.png" alt="Auto-collapsing borderless circular progress orb" width="48%" />
+  <img src="assets/v2.0_ui_panel_en.png" alt="Director control panel with 60fps MP4 recording studio" width="480" />
+</p>
+<p align="center">
+  <img src="assets/v2.0_mini_bar.png" alt="Semi-transparent floating mini control bar" width="444" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/v2.0_mini_orb.png" alt="Auto-collapsing borderless circular progress orb" width="91" />
 </p>
 
 ### 3. Interactive Tactical Review & Input Forensics HTML Report
 <p align="center">
-  <img src="assets/v2.0_report_overview_en.png" alt="HTML Report overview, round progression Gantt timeline, and 1P vs 2P key matchup" width="48%" />
-  <img src="assets/v2.0_report_tactics_en.png" alt="Esports tactical analytics: neutral spectrum, cancels with hit-confirm, and side execution check" width="48%" />
+  <img src="assets/v2.0_report_overview_en.png" alt="HTML Report overview, round progression Gantt timeline, and player analysis" width="85%" />
 </p>
 <p align="center">
-  <img src="assets/v2.0_report_anticheat_en.png" alt="APM trend timeline, microswitch recoil Gaussian distribution, and defense reaction bucket" width="80%" />
+  <img src="assets/v2.0_report_tactics_en.png" alt="Esports tactical analytics: neutral spectrum, cancels with hit-confirm, and side execution check" width="48%" />
+  <img src="assets/v2.0_report_anticheat_en.png" alt="APM trend timeline, microswitch recoil Gaussian distribution, and defense reaction bucket" width="48%" />
 </p>
 
 ---

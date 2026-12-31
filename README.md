@@ -15,29 +15,32 @@
 
 ## 🖼️ 實機介面與分析報告預覽 (Screenshots)
 
-### 1. 實機重播、雙側翼高清指令 HUD 與導播控制面板
+### 1. 實機重播與雙側翼高清透明指令 HUD
 <p align="center">
   <img src="assets/v2.0_live_garou_zh.png" alt="餓狼 MOW 實機重播與繁中導播介面" width="48%" />
-  <img src="assets/v2.0_ui_panel_en.png" alt="導播控制面板與 60fps MP4 錄影工坊" width="48%" />
+  <img src="assets/v2.0_live_sf3_akuma.png" alt="快打旋風 3.3 實機重播與 Capcom 6 鍵高清指令瀑布" width="48%" />
 </p>
 <p align="center">
-  <img src="assets/v2.0_live_sf3_akuma.png" alt="快打旋風 3.3 實機重播與 Capcom 6 鍵高清指令瀑布" width="48%" />
-  <img src="assets/v2.0_live_sf3_combo.png" alt="快打旋風 3.3 實戰連段與雙側翼透明 HUD" width="48%" />
+  <img src="assets/v2.0_live_sf3_combo.png" alt="快打旋風 3.3 實戰連段與雙側翼透明 HUD" width="75%" />
 </p>
 
-### 2. 簡易浮動條與無毛邊圓形進度球 (`F11`)
+### 2. 導播控制面板、簡易浮動條與圓形進度球 (`F11`)
 <p align="center">
-  <img src="assets/v2.0_mini_bar.png" alt="簡易半透明浮動控制條" width="48%" />
-  <img src="assets/v2.0_mini_orb.png" alt="自動縮合無毛邊圓形進度球" width="48%" />
+  <img src="assets/v2.0_ui_panel_en.png" alt="導播控制面板與 60fps MP4 錄影工坊" width="480" />
+</p>
+<p align="center">
+  <img src="assets/v2.0_mini_bar.png" alt="簡易半透明浮動控制條" width="444" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/v2.0_mini_orb.png" alt="自動縮合無毛邊圓形進度球" width="91" />
 </p>
 
 ### 3. 互動式格鬥電競戰術復盤與指令鑑識 HTML 報告
 <p align="center">
-  <img src="assets/v2.0_report_overview_zh.png" alt="HTML 報告總覽、對局比分甘特時間軸與 1P vs 2P 關鍵對比" width="48%" />
-  <img src="assets/v2.0_report_tactics_zh.png" alt="四大格鬥電競戰術復盤模組（立回、取消連段與命中確認、出招失誤體檢）" width="48%" />
+  <img src="assets/v2.0_report_overview_zh.png" alt="HTML 報告總覽、對局比分甘特時間軸與玩家分析" width="85%" />
 </p>
 <p align="center">
-  <img src="assets/v2.0_report_anticheat_zh.png" alt="APM 手速趨勢、按鍵長短分佈山丘圖與防禦反應速見圖" width="80%" />
+  <img src="assets/v2.0_report_tactics_zh.png" alt="四大格鬥電競戰術復盤模組（立回、取消連段與命中確認、出招失誤體檢）" width="48%" />
+  <img src="assets/v2.0_report_anticheat_zh.png" alt="APM 手速趨勢、按鍵長短分佈山丘圖與防禦反應速見圖" width="48%" />
 </p>
 
 ---
